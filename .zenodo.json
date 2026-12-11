@@ -1,0 +1,23 @@
+{
+  "title": "Resolution of Open Problem (7.C) on the True Prosoluble Completion (arXiv:math/0512242v2)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) affirmative resolution of Open Problem (7.C) from Arzhantseva, de la Harpe, and Kahrobaei, The true prosoluble completion of a group: examples and open problems (arXiv:math/0512242v2, Geometriae Dedicata 124 (2007), 5–26; ARXM-30185).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:math/0512242",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
