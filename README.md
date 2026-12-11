@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234794-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4794)
 [![Verify Lean 4](https://github.com/sntntHb/prosoluble-completion-7c-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/prosoluble-completion-7c-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076122.svg)](https://doi.org/10.5281/zenodo.25076122)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) affirmative resolution of **Open Problem (7.C)** from Arzhantseva, de la Harpe, and Kahrobaei, *The true prosoluble completion of a group: examples and open problems* (`arXiv:math/0512242v2`, *Geometriae Dedicata* 124 (2007), 5–26; `ARXM-30185`).
 
